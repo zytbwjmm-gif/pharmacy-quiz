@@ -1,0 +1,1 @@
+{"name": "药学招聘刷题", "short_name": "药学刷题", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#f3f6f8", "theme_color": "#176b65", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
